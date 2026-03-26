@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 454a24ee469743540a68716a05c38989
+guid: 81ebfbc980a6d5a4d8c531bbc2c63152
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -121,7 +121,7 @@ ModelImporter:
     legStretch: 0.05
     feetSpacing: 0
     globalScale: 1
-    rootMotionBoneName: jnt_Skeleton
+    rootMotionBoneName: skeletonFather
     hasTranslationDoF: 0
     hasExtraRoot: 0
     skeletonHasParents: 1
